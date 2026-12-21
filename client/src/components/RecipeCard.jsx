@@ -7,6 +7,7 @@ import {IoMdHeart} from "react-icons/io";
 import {useEffect, useState} from "react";
 import {MdOutlineModeEdit} from "react-icons/md";
 import customFetch from "../utils/customFetch.js";
+import {Link} from "react-router-dom";
 
 
 
@@ -53,7 +54,9 @@ const RecipeCard = ({recipe}) => {
 
                                     ( <CiHeart onClick={()=> updateRecipe(recipe)} style={{ fontSize: '1.5rem',cursor: 'pointer' }}/>)
                                    }
-                                <MdOutlineModeEdit style={{ cursor: 'pointer' }} className={`ms-1`} />
+                                <Link to={`/edit/${recipe._id}`}>
+                                    <MdOutlineModeEdit style={{ cursor: 'pointer' }} className={`ms-1`} />
+                                </Link>
 
                                 {/*<IoMdHeart />*/}
 

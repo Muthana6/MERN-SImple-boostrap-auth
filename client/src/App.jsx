@@ -9,6 +9,7 @@ import Home from "./pages/Home.jsx";
 import {useAuthContext} from "../hooks/useAuthContext.js";
 import Register from "./pages/Register.jsx";
 import Recipe from "./pages/Recipe.jsx";
+import EditRecipe from "./pages/EditRecipe.jsx";
 
 function App() {
     const {user, authIsReady} = useAuthContext()
@@ -22,6 +23,7 @@ function App() {
                 <Route path="/" element={user?
                     <Home /> : <Navigate to="/login" replace/>} />
                 <Route path="/:id" element={<Recipe />} />
+                <Route path="/edit/:id" element={user ? <EditRecipe /> : <Navigate to="/login" replace/>} />
 
                 <Route path="/login" element={ !user?
                     <Login  /> : <Navigate to="/" replace/> } />

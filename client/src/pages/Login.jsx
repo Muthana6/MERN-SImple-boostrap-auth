@@ -1,5 +1,5 @@
 import {Button, Col, Container, Form, Row} from "react-bootstrap";
-import {useEffect, useState} from "react";
+import {useState} from "react";
 import customFetch from "../utils/customFetch.js";
 import {useAuthContext} from "../../hooks/useAuthContext.js";
 import {Link} from "react-router-dom";
@@ -10,9 +10,7 @@ const Login = () => {
     const [email, setEmail] = useState('')
     const [error, setError] = useState(null)
     const [password, setPassword] = useState('')
-    const [userData, setUserData] = useState(null);
     const { dispatch } = useAuthContext();
-    const {user} = useAuthContext();
 
 
     const submitHandler = async (e) => {
@@ -32,7 +30,6 @@ const Login = () => {
         <Container className={`mt-5 `}>
             <Row className="justify-content-md-center pt-4">
                 <Col xs={12} md={6} className={`pt-4`}>
-                    {/*{userData()}*/}
                     <Container className={`border border-secondary rounded mb-5 p-4 shadow-1-secondary shadow`}>
                         <h2 className={`mt text-muted mb-5`}>Sign In</h2>
 
@@ -73,7 +70,7 @@ const Login = () => {
                         <Row className={`py-3`}>
                             <Col>
                                 New Customer?
-                                <Link to={ `/register`}>Register</Link>
+                                <Link to={ `/register`}> Register</Link>
                             </Col>
                         </Row>
 

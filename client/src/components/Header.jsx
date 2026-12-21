@@ -2,7 +2,7 @@ import {Button, Container, Nav, Navbar, NavDropdown} from "react-bootstrap";
 import customFetch from "../utils/customFetch.js";
 import {useContext} from "react";
 import {useAuthContext} from "../../hooks/useAuthContext.js";
-import {useNavigate} from "react-router-dom";
+import {useNavigate, Link} from "react-router-dom";
 
 const Header = () => {
     const {user, dispatch} = useAuthContext()
@@ -22,7 +22,7 @@ const Header = () => {
         <Navbar expand="lg" className="bg-body-tertiary"
                  >
             <Container>
-                <Navbar.Brand className={`text-primary h1`} href="#home">Meal Rep</Navbar.Brand>
+                <Navbar.Brand as={Link} to="/" className={`text-primary h1`}>Meal Rep</Navbar.Brand>
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className="ms-auto">
