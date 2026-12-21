@@ -79,8 +79,8 @@ const Register = () => {
 
                         <Row className={`py-3`}>
                             <Col>
-                                New Customer?
-                                <Link to={ `/login`}>Login</Link>
+                                Already a customer?
+                                <Link to={ `/login`}> Login</Link>
                             </Col>
                         </Row>
 
