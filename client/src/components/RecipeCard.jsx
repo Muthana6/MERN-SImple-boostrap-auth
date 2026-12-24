@@ -1,14 +1,11 @@
 import {Card, Col, Row} from "react-bootstrap";
 import {useRecipeContext} from "../../hooks/useRecipeContext.js";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
-import { FaTrashAlt } from "react-icons/fa";
+import {FaTrashAlt} from "react-icons/fa";
 import {CiHeart} from "react-icons/ci";
 import {IoMdHeart} from "react-icons/io";
-import {useEffect, useState} from "react";
 import {MdOutlineModeEdit} from "react-icons/md";
 import customFetch from "../utils/customFetch.js";
 import {Link} from "react-router-dom";
-
 
 
 const RecipeCard = ({recipe}) => {

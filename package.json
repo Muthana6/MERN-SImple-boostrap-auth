@@ -1,0 +1,21 @@
+{
+  "name": "boostrap-auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "build:client": "npm run build --prefix client",
+    "start": "concurrently --kill-others-on-fail \"npm run start:backend\" \"npm run preview:client\"",
+    "start:backend": "npm start --prefix backend",
+    "preview:client": "npm run preview --prefix client",
+    "dev": "concurrently --kill-others-on-fail \"npm run dev:backend\" \"npm run dev:client\"",
+    "dev:backend": "npm run server --prefix backend",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1"
+  }
+}
+
